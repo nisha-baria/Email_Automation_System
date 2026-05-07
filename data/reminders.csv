@@ -1,0 +1,4 @@
+id,title,contact_id,campaign_id,start_at_utc,rrule,active
+R1,Project Deadline,C1,CAMP_01,2026-05-10T10:00:00Z,,1
+R2,Weekly Meeting,C2,CAMP_02,2026-05-05T09:00:00Z,FREQ=WEEKLY;BYDAY=TU,1
+R3,Task Reminder,C3,CAMP_01,2026-05-06T15:30:00Z,,1
